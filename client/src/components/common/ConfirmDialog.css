@@ -1,0 +1,41 @@
+.ev-confirm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-4);
+}
+
+.ev-confirm__icon {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-pill);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ev-confirm__icon--danger {
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+}
+
+.ev-confirm__icon--primary {
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+.ev-confirm__message {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+.ev-confirm__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-3);
+  width: 100%;
+  margin-top: var(--space-2);
+}
+

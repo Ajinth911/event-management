@@ -1,0 +1,46 @@
+.ev-teditor {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.ev-teditor__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+@media (min-width: 640px) {
+  .ev-teditor__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.ev-teditor__checks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-5);
+}
+
+.ev-teditor__check {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ev-teditor__check input {
+  width: 17px;
+  height: 17px;
+  accent-color: var(--color-primary);
+}
+
+.ev-teditor__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-3);
+  padding-top: var(--space-2);
+}
+

@@ -1,0 +1,197 @@
+.ev-success-ticket {
+  max-width: 420px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-5);
+}
+
+.ev-success-ticket__status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 16px;
+  border-radius: var(--radius-pill);
+  background: var(--color-success-bg);
+  color: var(--color-success-text);
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+}
+
+.ev-success-ticket__orb-stage {
+  position: relative;
+  width: 180px;
+  height: 112px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ev-success-ticket__orb {
+  width: 102px;
+  height: 102px;
+  border-radius: 50%;
+  background: var(--gradient-success-orb);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  font-size: var(--font-size-sm);
+  font-weight: 800;
+  box-shadow: 0 18px 40px rgba(56, 189, 248, 0.35);
+}
+
+.ev-confetti {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  animation: confettiFall 2.2s ease-in-out infinite alternate;
+}
+
+.ev-confetti--1 { top: 8px; left: 16px; background: #a855f7; }
+.ev-confetti--2 { top: 24px; right: 14px; background: #f472b6; animation-delay: 0.2s; }
+.ev-confetti--3 { bottom: 16px; left: 8px; background: #38bdf8; animation-delay: 0.4s; }
+.ev-confetti--4 { bottom: 12px; right: 12px; background: #facc15; animation-delay: 0.3s; }
+.ev-confetti--5 { top: 4px; right: 44px; background: #34d399; animation-delay: 0.5s; }
+.ev-confetti--6 { top: 52px; left: 4px; background: #fb7185; animation-delay: 0.1s; }
+
+/* Realistic Perforated Ticket Card */
+.ev-eticket {
+  width: 100%;
+  background: #ffffff;
+  color: #0f172a;
+  border-radius: var(--radius-xl);
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 20px 44px rgba(15, 23, 42, 0.1);
+  overflow: hidden;
+  padding: var(--space-5) var(--space-5) var(--space-4);
+}
+
+.ev-eticket__header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: var(--space-4);
+}
+
+.ev-eticket__brand {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #0f172a;
+}
+
+.ev-eticket__code {
+  font-family: var(--font-family-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--color-primary);
+  background: var(--color-primary-light);
+  padding: 2px 10px;
+  border-radius: var(--radius-pill);
+}
+
+.ev-eticket__meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+}
+
+.ev-eticket__label {
+  display: block;
+  font-size: 11px;
+  color: #64748b;
+}
+
+.ev-eticket__value {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.ev-eticket__qr-stage {
+  display: flex;
+  justify-content: center;
+  padding: var(--space-2) 0 var(--space-4);
+}
+
+.ev-eticket__qr-frame {
+  position: relative;
+  padding: 14px;
+}
+
+.ev-eticket__qr-img {
+  width: 172px;
+  height: 172px;
+  object-fit: contain;
+}
+
+.ev-eticket__corner {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  border: 2.5px solid #0f172a;
+}
+
+.ev-eticket__corner--tl { top: 0; left: 0; border-right: 0; border-bottom: 0; border-top-left-radius: 5px; }
+.ev-eticket__corner--tr { top: 0; right: 0; border-left: 0; border-bottom: 0; border-top-right-radius: 5px; }
+.ev-eticket__corner--bl { bottom: 0; left: 0; border-right: 0; border-top: 0; border-bottom-left-radius: 5px; }
+.ev-eticket__corner--br { bottom: 0; right: 0; border-left: 0; border-top: 0; border-bottom-right-radius: 5px; }
+
+.ev-eticket__perforation {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin: var(--space-2) calc(var(--space-5) * -1);
+}
+
+.ev-eticket__dash {
+  width: 100%;
+  border-top: 2px dashed #e2e8f0;
+}
+
+.ev-eticket__notch {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--color-bg-subtle);
+  border: 1px solid #e5e7eb;
+}
+
+.ev-eticket__notch--left { left: -11px; }
+.ev-eticket__notch--right { right: -11px; }
+
+.ev-eticket__footer {
+  padding-top: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #475569;
+}
+
+.ev-eticket__paid {
+  font-size: 11px;
+  color: #15803d;
+}
+
+.ev-success-ticket__actions {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.ev-success-ticket__actions .ev-btn {
+  border-radius: var(--radius-pill);
+}
+

@@ -1,0 +1,126 @@
+.ev-gallery__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .ev-gallery__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.ev-gallery__tile {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  background: var(--color-bg-muted);
+  border: 1px solid var(--color-border-subtle);
+  box-shadow: var(--shadow-xs);
+  padding: 0;
+}
+
+.ev-gallery__tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.ev-gallery__tile:hover img {
+  transform: scale(1.07);
+}
+
+.ev-gallery__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 35%, rgba(15, 23, 42, 0.78) 100%);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+  padding: var(--space-4);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+.ev-gallery__tile:hover .ev-gallery__overlay,
+.ev-gallery__tile:focus-visible .ev-gallery__overlay {
+  opacity: 1;
+}
+
+.ev-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  background: rgba(10, 14, 26, 0.92);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-6);
+  animation: fadeIn 180ms ease;
+}
+
+.ev-lightbox__close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ev-lightbox__nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ev-lightbox__nav--prev {
+  left: 20px;
+}
+
+.ev-lightbox__nav--next {
+  right: 20px;
+}
+
+.ev-lightbox__figure {
+  max-width: 920px;
+  width: 100%;
+  text-align: center;
+}
+
+.ev-lightbox__img {
+  max-height: 78vh;
+  width: auto;
+  margin: 0 auto;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.5);
+}
+
+.ev-lightbox__caption {
+  margin-top: var(--space-4);
+  color: #e2e8f0;
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+}
+

@@ -1,0 +1,153 @@
+.ev-aform {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.ev-aform__title {
+  font-size: var(--font-size-xl);
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.ev-aform__sub {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+  margin-top: 2px;
+}
+
+.ev-aform__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+@media (min-width: 640px) {
+  .ev-aform__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.ev-aform__full {
+  grid-column: 1 / -1;
+}
+
+.ev-aform__checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: var(--font-size-xs);
+  font-weight: 500;
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.ev-aform__checkbox input[type='checkbox'] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--color-primary);
+  cursor: pointer;
+}
+
+.ev-aform__req {
+  color: var(--color-danger);
+}
+
+.ev-aform__err {
+  font-size: 12px;
+  color: var(--color-danger);
+  margin-top: 4px;
+}
+
+.ev-aform__file-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ev-aform__file-label {
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.ev-aform__file-drop {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 14px;
+  border-radius: var(--radius-md);
+  border: 1.5px dashed var(--color-border-strong);
+  background: var(--color-surface);
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+}
+
+.ev-aform__file-drop:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.ev-aform__bottom-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+  align-items: end;
+  padding-top: var(--space-2);
+}
+
+@media (min-width: 640px) {
+  .ev-aform__bottom-row {
+    grid-template-columns: auto 1fr;
+    gap: var(--space-6);
+  }
+}
+
+.ev-aform__passes {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ev-aform__passes-label {
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.ev-aform__stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.ev-aform__step-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-xs);
+}
+
+.ev-aform__step-btn:hover:not(:disabled) {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.ev-aform__step-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.ev-aform__qty {
+  font-size: 1.2rem;
+  font-weight: 800;
+  min-width: 24px;
+  text-align: center;
+}
+

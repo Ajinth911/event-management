@@ -1,0 +1,113 @@
+.ev-preview {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-xl);
+  padding: var(--space-4);
+  box-shadow: var(--shadow-xs);
+}
+
+.ev-preview__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+}
+
+.ev-preview__live {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.ev-preview__live-icon {
+  color: var(--color-primary);
+}
+
+.ev-preview__mode strong {
+  color: var(--color-text);
+}
+
+.ev-preview__stage {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.ev-preview__browser {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius-lg);
+  border: 1.5px solid rgba(124, 58, 237, 0.25);
+  overflow: hidden;
+  background: var(--color-bg);
+  box-shadow: var(--shadow-md);
+  transition: max-width var(--transition-base);
+}
+
+.ev-preview__browser--mobile {
+  max-width: 390px;
+  border-radius: 32px;
+  border: 6px solid #1e293b;
+}
+
+.ev-preview__chrome {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  background: var(--color-bg-subtle);
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.ev-preview__dots {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.ev-preview__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.ev-preview__dot--red { background: #fb7185; }
+.ev-preview__dot--yellow { background: #fbbf24; }
+.ev-preview__dot--green { background: #34d399; }
+
+.ev-preview__address {
+  flex: 1;
+  max-width: 320px;
+  margin: 0 auto;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--color-bg-muted);
+  font-size: 11px;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.ev-preview__viewport {
+  flex: 1;
+  max-height: calc(100vh - 210px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  background: var(--page-bg);
+  background-size: cover;
+  background-position: center;
+}
+
+/* Ensure scroll-reveal sections are always immediately visible inside Live Preview */
+.ev-preview__viewport .reveal {
+  opacity: 1 !important;
+  transform: none !important;
+}
+

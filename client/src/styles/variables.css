@@ -1,0 +1,192 @@
+/* ==========================================================================
+   EventVibe Hub / VIBE 2026 — Global Design Tokens
+   Extracted directly from the UI design mockups.
+   Admin Theme Settings override these CSS variables dynamically on :root.
+   ========================================================================== */
+
+:root {
+  /* Brand & Accent Colors */
+  --color-primary: #7c3aed;
+  --color-primary-hover: #6d28d9;
+  --color-primary-light: #ede9fe;
+  --color-primary-soft: rgba(124, 58, 237, 0.12);
+  --color-secondary: #3b82f6;
+  --color-secondary-light: #dbeafe;
+  --color-cyan: #22d3ee;
+  --color-pink: #f472b6;
+
+  /* Signature Gradients (extracted from Hero CTA, Popular Pass, Modal, Publish btn) */
+  --gradient-brand: linear-gradient(90deg, #9333ea 0%, #6366f1 50%, #3b82f6 100%);
+  --gradient-brand-hover: linear-gradient(90deg, #7e22ce 0%, #4f46e5 50%, #2563eb 100%);
+  --gradient-razorpay: linear-gradient(90deg, #22d3ee 0%, #6366f1 52%, #9333ea 100%);
+
+  /* Configurable Button Tokens (supports Solid Color or Gradient via Admin Theme) */
+  --button-bg: var(--gradient-brand);
+  --button-bg-hover: var(--gradient-brand-hover);
+  --button-text: #ffffff;
+
+  /* Configurable Page & Hero Background Tokens */
+  --page-bg: #ffffff;
+  --page-bg-size: cover;
+  --page-bg-attachment: scroll;
+  --hero-bg: var(--gradient-hero-mesh);
+  --hero-bg-size: cover;
+  --font-scale: 1;
+  --gradient-hero-mesh:
+    radial-gradient(ellipse 65% 55% at 85% 30%, rgba(168, 85, 247, 0.24) 0%, transparent 70%),
+    radial-gradient(ellipse 55% 50% at 62% 72%, rgba(96, 165, 250, 0.22) 0%, transparent 65%),
+    radial-gradient(ellipse 40% 45% at 15% 20%, rgba(233, 213, 255, 0.32) 0%, transparent 65%),
+    linear-gradient(180deg, #faf8ff 0%, #ffffff 100%);
+  --gradient-footer:
+    radial-gradient(circle at 80% 20%, rgba(124, 58, 237, 0.28) 0%, transparent 45%),
+    radial-gradient(circle at 20% 80%, rgba(59, 130, 246, 0.2) 0%, transparent 45%),
+    linear-gradient(135deg, #161433 0%, #0f172a 55%, #1a1338 100%);
+  --gradient-dark-card:
+    radial-gradient(circle at 85% 20%, rgba(59, 130, 246, 0.25) 0%, transparent 50%),
+    linear-gradient(145deg, #1e1b4b 0%, #0f172a 100%);
+  --gradient-success-orb: linear-gradient(135deg, #6ee7b7 0%, #38bdf8 100%);
+
+  /* Neutrals — Light Mode Default */
+  --color-bg: #ffffff;
+  --color-bg-subtle: #f8f9fc;
+  --color-bg-muted: #f3f4f8;
+  --color-surface: #ffffff;
+  --color-surface-glass: rgba(255, 255, 255, 0.88);
+  --color-surface-elevated: #ffffff;
+  --color-sidebar-bg: #f7f8fb;
+
+  /* Text Colors */
+  --color-text: #0f172a;
+  --color-text-secondary: #475569;
+  --color-text-muted: #64748b;
+  --color-text-inverse: #ffffff;
+
+  /* Borders */
+  --color-border: #e5e7eb;
+  --color-border-subtle: #eceef3;
+  --color-border-strong: #d1d5db;
+
+  /* Semantic Status Colors */
+  --color-success: #10b981;
+  --color-success-bg: #dcfce7;
+  --color-success-text: #15803d;
+  --color-success-border: #86efac;
+
+  --color-warning: #f59e0b;
+  --color-warning-bg: #fef3c7;
+  --color-warning-text: #b45309;
+  --color-warning-border: #fcd34d;
+
+  --color-danger: #ef4444;
+  --color-danger-bg: #fee2e2;
+  --color-danger-text: #b91c1c;
+  --color-danger-border: #fca5a5;
+  --color-soldout-card: #fff1f2;
+
+  --color-info: #3b82f6;
+  --color-info-bg: #dbeafe;
+  --color-info-text: #1d4ed8;
+
+  /* Typography */
+  --font-family-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-family-display: 'Plus Jakarta Sans', 'Space Grotesk', 'Inter', sans-serif;
+  --font-family-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --font-size-xs: 0.75rem;      /* 12px */
+  --font-size-sm: 0.875rem;     /* 14px */
+  --font-size-base: 1rem;       /* 16px */
+  --font-size-lg: 1.125rem;     /* 18px */
+  --font-size-xl: 1.25rem;      /* 20px */
+  --font-size-2xl: 1.5rem;      /* 24px */
+  --font-size-3xl: 2rem;        /* 32px */
+  --font-size-4xl: 2.75rem;     /* 44px */
+  --font-size-hero: clamp(2.35rem, 5vw, 3.75rem);
+
+  --line-height-tight: 1.06;
+  --line-height-snug: 1.25;
+  --line-height-normal: 1.55;
+  --line-height-relaxed: 1.7;
+
+  /* Border Radii */
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-2xl: 24px;
+  --radius-pill: 9999px;
+  --button-radius: 12px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 20px 44px rgba(15, 23, 42, 0.12);
+  --shadow-modal: 0 24px 64px rgba(15, 23, 42, 0.28);
+  --shadow-brand: 0 10px 28px rgba(124, 58, 237, 0.32);
+  --shadow-brand-lg: 0 14px 36px rgba(99, 102, 241, 0.36);
+  --shadow-popular-card: 0 16px 40px rgba(124, 58, 237, 0.18), 0 0 0 1.5px rgba(124, 58, 237, 0.38);
+
+  /* Spacing Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* Layout */
+  --container-max: 1180px;
+  --navbar-height: 72px;
+  --sidebar-width: 244px;
+
+  /* Z-index */
+  --z-base: 1;
+  --z-sticky: 40;
+  --z-dropdown: 60;
+  --z-modal: 100;
+  --z-toast: 200;
+
+  /* Transitions */
+  --transition-fast: 150ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-base: 240ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-slow: 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Dark Theme Mode Override */
+[data-theme='dark'] {
+  --color-bg: #0b0f19;
+  --color-bg-subtle: #111827;
+  --color-bg-muted: #1e293b;
+  --color-surface: #131b2e;
+  --color-surface-glass: rgba(19, 27, 46, 0.9);
+  --color-surface-elevated: #1a243b;
+  --color-sidebar-bg: #0f1626;
+
+  --color-text: #f8fafc;
+  --color-text-secondary: #cbd5e1;
+  --color-text-muted: #94a3b8;
+
+  --color-border: #263147;
+  --color-border-subtle: #1e293b;
+  --color-border-strong: #334155;
+
+  --color-primary-light: rgba(124, 58, 237, 0.22);
+  --color-soldout-card: rgba(239, 68, 68, 0.1);
+
+  --gradient-hero-mesh:
+    radial-gradient(ellipse 65% 55% at 85% 30%, rgba(124, 58, 237, 0.28) 0%, transparent 70%),
+    radial-gradient(ellipse 55% 50% at 62% 72%, rgba(59, 130, 246, 0.22) 0%, transparent 65%),
+    linear-gradient(180deg, #0d1224 0%, #0b0f19 100%);
+
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.38);
+  --shadow-lg: 0 22px 48px rgba(0, 0, 0, 0.48);
+}
+

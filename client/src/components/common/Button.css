@@ -1,0 +1,165 @@
+.ev-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 600;
+  border-radius: var(--button-radius);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast),
+    background var(--transition-fast), border-color var(--transition-fast),
+    opacity var(--transition-fast);
+  white-space: nowrap;
+  position: relative;
+  border: 1px solid transparent;
+  line-height: 1;
+}
+
+.ev-btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.ev-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.ev-btn--sm {
+  height: 36px;
+  padding: 0 14px;
+  font-size: var(--font-size-xs);
+}
+
+.ev-btn--md {
+  height: 44px;
+  padding: 0 20px;
+  font-size: var(--font-size-sm);
+}
+
+.ev-btn--lg {
+  height: 52px;
+  padding: 0 28px;
+  font-size: var(--font-size-base);
+}
+
+.ev-btn--full {
+  width: 100%;
+}
+
+/* Variants matching UI design mockups */
+.ev-btn--primary {
+  background: var(--button-bg);
+  color: var(--button-text);
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.16);
+}
+
+.ev-btn--primary:hover:not(:disabled) {
+  background: var(--button-bg-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.22);
+}
+
+.ev-btn--gradient {
+  background: var(--button-bg);
+  color: var(--button-text);
+  box-shadow: var(--shadow-brand);
+}
+
+.ev-btn--gradient:hover:not(:disabled) {
+  background: var(--button-bg-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-brand-lg);
+}
+
+.ev-btn--razorpay {
+  background: var(--gradient-razorpay);
+  color: var(--button-text);
+  box-shadow: 0 10px 26px rgba(99, 102, 241, 0.3);
+}
+
+.ev-btn--razorpay:hover:not(:disabled) {
+  transform: translateY(-1px);
+  filter: brightness(1.04);
+  box-shadow: 0 14px 32px rgba(99, 102, 241, 0.44);
+}
+
+.ev-btn--dark {
+  background: #0f172a;
+  color: #ffffff;
+}
+
+.ev-btn--dark:hover:not(:disabled) {
+  background: #1e293b;
+  transform: translateY(-1px);
+}
+
+.ev-btn--secondary {
+  background: #4b5563;
+  color: #ffffff;
+}
+
+.ev-btn--secondary:hover:not(:disabled) {
+  background: #374151;
+}
+
+.ev-btn--outline {
+  background: var(--color-surface);
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+.ev-btn--outline:hover:not(:disabled) {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  background: var(--color-primary-soft);
+}
+
+.ev-btn--outline-gradient {
+  background: var(--color-surface);
+  color: var(--color-primary);
+  border: 1.5px solid var(--color-primary);
+}
+
+.ev-btn--outline-gradient:hover:not(:disabled) {
+  background: var(--color-primary-soft);
+  transform: translateY(-1px);
+}
+
+.ev-btn--ghost {
+  background: transparent;
+  color: var(--color-text-secondary);
+}
+
+.ev-btn--ghost:hover:not(:disabled) {
+  background: var(--color-bg-muted);
+  color: var(--color-text);
+}
+
+.ev-btn--danger {
+  background: var(--color-danger);
+  color: #ffffff;
+}
+
+.ev-btn--danger:hover:not(:disabled) {
+  background: #dc2626;
+}
+
+.ev-btn__icon {
+  display: inline-flex;
+  align-items: center;
+}
+
+.ev-btn__spinner {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid currentColor;
+  border-top-color: transparent;
+  animation: evBtnSpin 0.65s linear infinite;
+}
+
+@keyframes evBtnSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+

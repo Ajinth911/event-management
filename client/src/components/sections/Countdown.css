@@ -1,0 +1,66 @@
+.ev-countdown {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.ev-countdown__label {
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.ev-countdown__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(58px, 72px));
+  gap: 10px;
+}
+
+.ev-countdown__box {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  padding: 12px 8px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: transform var(--transition-fast);
+}
+
+.ev-countdown__box:hover {
+  transform: translateY(-2px);
+}
+
+.ev-countdown__num {
+  font-family: var(--font-family-display);
+  font-size: 1.45rem;
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--color-text);
+  font-variant-numeric: tabular-nums;
+}
+
+.ev-countdown__short {
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.ev-countdown__unit {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  margin-top: 2px;
+}
+
+.ev-countdown--compact .ev-countdown__grid {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.ev-countdown--compact .ev-countdown__num {
+  font-size: 1.2rem;
+}
+

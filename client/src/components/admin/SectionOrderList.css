@@ -1,0 +1,127 @@
+.ev-sec-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ev-sec-list__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.ev-sec-list__head h3 {
+  font-size: var(--font-size-base);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.ev-sec-list__add {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.ev-sec-list__add:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.ev-sec-list__hint {
+  font-size: 11px;
+  color: var(--color-text-muted);
+  margin-top: -6px;
+}
+
+.ev-sec-list__items {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ev-sec-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 13px 14px;
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  border: 1.5px solid var(--color-border-subtle);
+  box-shadow: var(--shadow-xs);
+  cursor: grab;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.ev-sec-item:hover {
+  border-color: var(--color-border-strong);
+}
+
+.ev-sec-item--active {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary-soft);
+}
+
+.ev-sec-item--dragging {
+  opacity: 0.5;
+}
+
+.ev-sec-item__left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.ev-sec-item__grip {
+  color: var(--color-text-muted);
+  flex-shrink: 0;
+}
+
+.ev-sec-item__label {
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  color: var(--color-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* iOS Toggle Switch (green = visible, coral/red = hidden, matching Image 2) */
+.ev-toggle {
+  width: 40px;
+  height: 22px;
+  border-radius: var(--radius-pill);
+  padding: 2px;
+  display: inline-flex;
+  align-items: center;
+  transition: background var(--transition-fast);
+  flex-shrink: 0;
+}
+
+.ev-toggle--on {
+  background: #10b981;
+  justify-content: flex-end;
+}
+
+.ev-toggle--off {
+  background: #ef4444;
+  justify-content: flex-start;
+}
+
+.ev-toggle__knob {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+}
+

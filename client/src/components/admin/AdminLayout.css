@@ -1,0 +1,121 @@
+.ev-admin-shell {
+  display: flex;
+  min-height: 100vh;
+  background: var(--color-bg-subtle);
+}
+
+.ev-admin-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.ev-admin-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-6) var(--space-5) var(--space-4);
+}
+
+@media (min-width: 1024px) {
+  .ev-admin-header {
+    padding: var(--space-6) var(--space-8) var(--space-4);
+  }
+}
+
+.ev-admin-header__left {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.ev-admin-header__menu {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text);
+}
+
+@media (min-width: 1024px) {
+  .ev-admin-header__menu {
+    display: none;
+  }
+}
+
+.ev-admin-header__crumb {
+  font-size: var(--font-size-xs);
+  font-weight: 500;
+  color: var(--color-text-muted);
+  margin-bottom: 2px;
+}
+
+.ev-admin-header__title {
+  font-family: var(--font-family-display);
+  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--color-text);
+}
+
+.ev-admin-header__right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.ev-admin-header__icon-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ev-admin-header__icon-btn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.ev-admin-header__live-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 40px;
+  padding: 0 14px;
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.ev-admin-header__live-link:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.ev-admin-content {
+  flex: 1;
+  padding: var(--space-2) var(--space-5) var(--space-10);
+}
+
+@media (min-width: 1024px) {
+  .ev-admin-content {
+    padding: var(--space-2) var(--space-8) var(--space-10);
+  }
+}
+

@@ -1,0 +1,214 @@
+.ev-tickets__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  align-items: stretch;
+}
+
+@media (min-width: 768px) {
+  .ev-tickets__grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-6);
+  }
+}
+
+.ev-ticket-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.ev-ticket-card:hover:not(.ev-ticket-card--soldout) {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.ev-ticket-card--soldout {
+  background: var(--color-soldout-card);
+  border-color: rgba(244, 63, 94, 0.22);
+}
+
+.ev-ticket-card--popular {
+  border-color: rgba(124, 58, 237, 0.45);
+  box-shadow: var(--shadow-popular-card);
+}
+
+@media (min-width: 768px) {
+  .ev-ticket-card--popular {
+    transform: translateY(-8px);
+  }
+  .ev-ticket-card--popular:hover {
+    transform: translateY(-12px);
+  }
+}
+
+.ev-ticket-card__popular-bar {
+  background: var(--gradient-brand);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  letter-spacing: 0.02em;
+}
+
+.ev-ticket-card__soldout-ribbon {
+  position: absolute;
+  top: 16px;
+  right: -30px;
+  background: #f43f5e;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 36px;
+  transform: rotate(38deg);
+  box-shadow: 0 2px 8px rgba(244, 63, 94, 0.35);
+  letter-spacing: 0.03em;
+}
+
+.ev-ticket-card__body {
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.ev-ticket-card__name {
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: var(--space-2);
+  text-align: center;
+}
+
+.ev-ticket-card--soldout .ev-ticket-card__name {
+  color: #9f1239;
+}
+
+.ev-ticket-card__price-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.ev-ticket-card__price {
+  font-family: var(--font-family-display);
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--color-text);
+  letter-spacing: -0.02em;
+}
+
+.ev-ticket-card--soldout .ev-ticket-card__price {
+  color: #9f1239;
+}
+
+.ev-ticket-card__strike {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  text-decoration: line-through;
+}
+
+.ev-ticket-card__seats {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  text-align: center;
+  margin-bottom: var(--space-5);
+}
+
+.ev-ticket-card__includes {
+  flex: 1;
+  border-top: 1px solid var(--color-border-subtle);
+  padding-top: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+.ev-ticket-card__includes-title {
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: var(--space-3);
+}
+
+.ev-ticket-card__features {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ev-ticket-card__feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+  line-height: 1.4;
+}
+
+.ev-ticket-card__check {
+  color: var(--color-primary);
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.ev-ticket-card__btn {
+  width: 100%;
+  height: 44px;
+  border-radius: var(--radius-pill);
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast),
+    background var(--transition-fast);
+}
+
+.ev-ticket-card__btn--popular {
+  background: var(--button-bg);
+  color: var(--button-text);
+  box-shadow: var(--shadow-brand);
+}
+
+.ev-ticket-card__btn--popular:hover {
+  background: var(--button-bg-hover);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-brand-lg);
+}
+
+.ev-ticket-card__btn--dark {
+  background: #0f172a;
+  color: #ffffff;
+}
+
+.ev-ticket-card__btn--dark:hover {
+  background: #1e293b;
+  transform: translateY(-1px);
+}
+
+.ev-ticket-card__btn--outline {
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 1.5px solid var(--color-border-strong);
+}
+
+.ev-ticket-card__btn--outline:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.ev-ticket-card__btn--soldout {
+  background: rgba(255, 255, 255, 0.72);
+  color: #9f1239;
+  border: 1px solid rgba(244, 63, 94, 0.25);
+  cursor: not-allowed;
+}
+

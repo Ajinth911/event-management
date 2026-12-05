@@ -1,0 +1,131 @@
+.ev-reg-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.ev-reg-search {
+  flex: 1;
+  min-width: 240px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 44px;
+  padding: 0 14px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  color: var(--color-text-muted);
+}
+
+.ev-reg-search input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: var(--font-size-xs);
+  color: var(--color-text);
+}
+
+.ev-reg-select {
+  height: 44px;
+  padding: 0 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+}
+
+.ev-reg-cell {
+  display: flex;
+  flex-direction: column;
+}
+
+.ev-reg-cell span {
+  font-size: 11px;
+  color: var(--color-text-muted);
+}
+
+.ev-reg-code {
+  font-family: var(--font-family-mono);
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.ev-reg-actions {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.ev-reg-actions button {
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-secondary);
+}
+
+.ev-reg-actions button:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.ev-reg-actions button.is-danger:hover {
+  border-color: var(--color-danger);
+  color: var(--color-danger);
+}
+
+.ev-reg-detail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.ev-reg-detail__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+}
+
+.ev-reg-detail__grid span {
+  display: block;
+  font-size: 11px;
+  color: var(--color-text-muted);
+}
+
+.ev-reg-detail__grid strong {
+  font-size: var(--font-size-sm);
+}
+
+.ev-reg-detail__custom {
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ev-reg-detail__custom h4 {
+  font-size: var(--font-size-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+}
+
+.ev-reg-detail__kv {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--font-size-xs);
+}
+
+.ev-reg-detail__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-3);
+}
+

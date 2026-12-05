@@ -1,0 +1,55 @@
+.ev-tk-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.ev-tk-filter {
+  height: 44px;
+  padding: 0 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+}
+
+.ev-tk-name {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ev-tk-eb {
+  font-size: 11px;
+  color: var(--color-success-text);
+  font-weight: 600;
+}
+
+.ev-tk-actions {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.ev-tk-actions button {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-secondary);
+}
+
+.ev-tk-actions button:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.ev-tk-actions button.is-danger:hover {
+  border-color: var(--color-danger);
+  color: var(--color-danger);
+}
+

@@ -1,0 +1,63 @@
+.ev-coupon {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ev-coupon__label {
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.ev-coupon__row {
+  display: flex;
+  gap: 8px;
+}
+
+.ev-coupon__input {
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  padding: 0 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.ev-coupon__input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary-soft);
+}
+
+.ev-coupon-applied {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  background: var(--color-success-bg);
+  border: 1px solid var(--color-success-border);
+  color: var(--color-success-text);
+  font-size: var(--font-size-xs);
+}
+
+.ev-coupon-applied__info {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.ev-coupon-applied__remove {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-danger-text);
+}
+

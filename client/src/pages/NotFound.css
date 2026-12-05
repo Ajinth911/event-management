@@ -1,0 +1,46 @@
+.ev-notfound {
+  min-height: 100vh;
+  background: var(--gradient-hero-mesh);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-5);
+}
+
+.ev-notfound__card {
+  max-width: 440px;
+  width: 100%;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-2xl);
+  padding: var(--space-10) var(--space-6);
+  text-align: center;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.ev-notfound__code {
+  font-family: var(--font-family-display);
+  font-size: 3.5rem;
+  font-weight: 800;
+  background: var(--gradient-brand);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.ev-notfound__card p {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+.ev-notfound__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: var(--space-3);
+}
+

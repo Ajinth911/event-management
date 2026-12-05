@@ -1,0 +1,58 @@
+.ev-settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  max-width: 960px;
+}
+
+.ev-settings-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-xs);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.ev-settings-card h2 {
+  font-size: var(--font-size-base);
+  font-weight: 700;
+}
+
+.ev-settings-card h3 {
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: var(--space-2);
+}
+
+.ev-settings-hint {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  margin-top: -10px;
+}
+
+.ev-settings-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .ev-settings-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .ev-settings-grid--3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.ev-settings-footer {
+  display: flex;
+  justify-content: flex-end;
+}
+

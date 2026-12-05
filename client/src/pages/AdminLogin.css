@@ -1,0 +1,82 @@
+.ev-login-page {
+  min-height: 100vh;
+  background: var(--gradient-hero-mesh);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-5);
+}
+
+.ev-login-card {
+  width: 100%;
+  max-width: 430px;
+  background: var(--color-surface-glass);
+  backdrop-filter: blur(22px);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-2xl);
+  padding: var(--space-8);
+  box-shadow: var(--shadow-lg);
+}
+
+.ev-login-card__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: var(--space-6);
+}
+
+.ev-login-card__logo {
+  width: 30px;
+  height: 30px;
+  border-radius: 10px;
+  background: var(--gradient-brand);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ev-login-card__logo-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ffffff;
+  transform: translate(3px, -2px);
+}
+
+.ev-login-card__brand-name {
+  font-family: var(--font-family-display);
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.ev-login-card__title {
+  font-size: var(--font-size-2xl);
+  font-weight: 800;
+  color: var(--color-text);
+  margin-bottom: 6px;
+}
+
+.ev-login-card__sub {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  margin-bottom: var(--space-6);
+}
+
+.ev-login-card__form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.ev-login-card__footer {
+  margin-top: var(--space-6);
+  text-align: center;
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+}
+
+.ev-login-card__footer a:hover {
+  color: var(--color-primary);
+}
+
